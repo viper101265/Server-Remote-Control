@@ -17,9 +17,23 @@ public class MCConsolePlugin extends JavaPlugin {
     public void onEnable() {
         saveDefaultConfig();
 
-        String backendUrl = getConfig().getString("backend-url", "wss://your-app.replit.app/plugin-ws");
+        String rawUrl = getConfig().getString("backend-url", "wss://your-app.replit.app/plugin-ws");
         int reconnectDelay = getConfig().getInt("reconnect-delay", 5);
         boolean debug = getConfig().getBoolean("debug", false);
+
+        // Auto-fix common mistake: user pastes https:// or http:// URL instead of wss:// / ws://
+        String backendUrl = rawUrl;
+        if (backendUrl.startsWith("https://")) {
+            backendUrl = "wss://" + backendUrl.substring("https://".length());
+            getLogger().warning("backend-url started with https:// — auto-corrected to wss://. Update your config.yml to avoid this warning.");
+        } else if (backendUrl.startsWith("http://")) {
+            backendUrl = "ws://" + backendUrl.substring("http://".length());
+            getLogger().warning("backend-url started with http:// — auto-corrected to ws://. Update your config.yml to avoid this warning.");
+        } else if (backendUrl.startsWith("wss://https://") || backendUrl.startsWith("wss://http://")) {
+            // Double-protocol: wss://https://... — strip the inner scheme
+            backendUrl = backendUrl.replaceFirst("wss://https://", "wss://").replaceFirst("wss://http://", "ws://");
+            getLogger().warning("backend-url had a double protocol (e.g. wss://https://...) — auto-corrected. Update your config.yml.");
+        }
 
         getLogger().info("MCConsole starting — connecting to: " + backendUrl);
 

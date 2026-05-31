@@ -1,0 +1,996 @@
+[12:55:26] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[12:55:26] [Server thread/INFO]: Loading properties
+[12:55:26] [Server thread/INFO]: Default game type: SURVIVAL
+[12:55:26] [Server thread/INFO]: This server is running Beast version git-Beast-"95dc571" (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[12:55:26] [Server thread/INFO]: Debug logging is disabled
+[12:55:26] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[12:55:26] [Server thread/INFO]: Using 4 threads for Netty based IO
+[12:55:26] [Server thread/INFO]: Generating keypair
+[12:55:26] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[12:55:26] [Server thread/INFO]: Using epoll channel type
+[12:55:26] [Server thread/INFO]: Beast: using libdeflate (Linux x86_64) compression from Velocity.
+[12:55:26] [Server thread/INFO]: Beast: using Java cipher from Velocity.
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/CompatHuskTowns.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Scoreboard.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Death Effects.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Damage Tagger.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Rewards.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Ambiguous plugin name `NBTAPI' for files `plugins/item-nbt-api-plugin-2.15.7.jar' and `plugins/item-nbt-api-plugin-2157.jar' in `plugins'
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Damage Effects.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Mob Tagger.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Newbie Helper.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Action Bar.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Glowing.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Logger.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Boss Bar.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/End Crystal Helper.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/Cheat Prevention.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/ERROR]: Could not load 'plugins/LootProtection.jar' in folder 'plugins'
+org.bukkit.plugin.InvalidDescriptionException: Invalid plugin.yml
+	at org.bukkit.plugin.java.JavaPluginLoader.getPluginDescription(JavaPluginLoader.java:150) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:135) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.io.FileNotFoundException: Jar does not contain plugin.yml
+	... 6 more
+[12:55:26] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[12:55:27] [Server thread/ERROR]: Could not load 'plugins/worldedit-bukkit-7.4.3 (1).jar' in folder 'plugins'
+org.bukkit.plugin.InvalidPluginException: java.lang.UnsupportedClassVersionError: com/sk89q/worldedit/bukkit/WorldEditPlugin has been compiled by a more recent version of the Java Runtime (class file version 69.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:131) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugin(SimplePluginManager.java:326) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.loadPlugins(SimplePluginManager.java:249) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.loadPlugins(CraftServer.java:318) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:216) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.UnsupportedClassVersionError: com/sk89q/worldedit/bukkit/WorldEditPlugin has been compiled by a more recent version of the Java Runtime (class file version 69.0), this version of the Java Runtime only recognizes class file versions up to 65.0
+	at java.lang.ClassLoader.defineClass1(Native Method) ~[?:?]
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:1027) ~[?:?]
+	at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:150) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:148) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:100) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:593) ~[?:?]
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	at java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.lang.Class.forName(Class.java:536) ~[?:?]
+	at java.lang.Class.forName(Class.java:515) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:78) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.java.JavaPluginLoader.loadPlugin(JavaPluginLoader.java:127) ~[server.jar:git-Beast-"95dc571"]
+	... 6 more
+[12:55:27] [Server thread/INFO]: [ChatGames] Loading ChatGames v1.0
+[12:55:27] [Server thread/INFO]: [ChatGames] Loaded language.
+[12:55:27] [Server thread/INFO]: [RegionPreserve] Loading RegionPreserve v1.4.2
+[12:55:27] [Server thread/INFO]: [ChunkSpawnerLimiter] Loading ChunkSpawnerLimiter v3.0.9
+[12:55:27] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.12.2
+[12:55:27] [Server thread/INFO]: [sApi] Loading sApi v1.0
+[12:55:27] [Server thread/INFO]: [MCConsole] Loading MCConsole v1.0.0
+[12:55:27] [Server thread/INFO]: [PlugMan] Loading PlugMan v2.1.7
+[12:55:27] [Server thread/INFO]: [NeuralNetworkAPI] Loading NeuralNetworkAPI v1.0.6
+[12:55:27] [Server thread/INFO]: [CommandTimer] Loading CommandTimer v8.17.1
+[12:55:27] [Server thread/INFO]: [WildStacker] Loading WildStacker v2026.1
+[12:55:27] [Server thread/INFO]: [CustomPolls] Loading CustomPolls v1.1.1
+[12:55:27] [Server thread/INFO]: [NoEndPortals] Loading NoEndPortals v1.3
+[12:55:27] [Server thread/INFO]: [EaglerHostCore] Loading EaglerHostCore v1.0.0
+[12:55:27] [Server thread/INFO]: [Blue Slime Core] Loading BlueSlimeCore v2.9.7.482
+[12:55:27] [Server thread/INFO]: [EaglerXServer] Loading EaglercraftXServer v1.1.0
+[12:55:27] [Server thread/INFO]: [EaglerXServer] (Platform: Bukkit)
+[12:55:27] [Server thread/WARN]: [EaglerXServer] Note: Its highly recommended to install EaglerXServer on BungeeCord or Velocity instead, you will have a much better experience
+[12:55:27] [Server thread/WARN]: [EaglerXServer] Note: If you are not using Spigot (or a derivative like Paper) or a version above 1.12.2, things probably won't work right
+[12:55:27] [Server thread/INFO]: [EaglerXServer] Config file was updated: /minecraft/plugins/EaglercraftXServer/settings.yml
+[12:55:27] [Server thread/INFO]: [EaglerXServer] Server Name: "EaglerHostServer"
+[12:55:27] [Server thread/INFO]: [Suggestions] Loading Suggestions v4.0
+[12:55:27] [Server thread/INFO]: [packetevents] Loading packetevents v2.12.1
+[12:55:28] [Server thread/INFO]: [TreeCapitator] Loading TreeCapitator v1.0
+[12:55:28] [Server thread/INFO]: [NBTAPI] Loading NBTAPI v2.15.7
+[12:55:28] [Server thread/INFO]: [NBTAPI] [NBTAPI] Found Minecraft: v1_12_R1! Trying to find NMS support
+[12:55:28] [Server thread/INFO]: [NBTAPI] [NBTAPI] NMS support 'MC1_12_R1' loaded!
+[12:55:28] [Server thread/INFO]: [NBTAPI] [NBTAPI] Using the plugin 'NBTAPI' to create a bStats instance!
+[12:55:28] [Server thread/INFO]: [DupeTracker] Loading DupeTracker v1.0.0
+[12:55:28] [Server thread/INFO]: [AEF] Loading AnarchyExploitFixes v2.7.12
+[12:55:28] [Server thread/INFO]: [BlissGems] Loading BlissGems v11.4.2
+[12:55:28] [Server thread/INFO]: [CommandBlocker] Loading CommandBlocker v1.7.2
+[12:55:28] [Server thread/INFO]: [ClearLag] Loading ClearLag v3.2.2
+[12:55:28] [Server thread/INFO]: [CMILib] Loading CMILib v1.5.7.5
+[12:55:28] [Server thread/INFO]: [SetSpawn] Loading SetSpawn v1.5
+[12:55:28] [Server thread/INFO]: [ajAntiXray] Loading ajAntiXray v2.0.5
+[12:55:28] [Thread-6/INFO]: [NBTAPI] [NBTAPI] The NBT-API seems to be up-to-date!
+[12:55:28] [Server thread/INFO]: [EnderChest] Loading EnderChest v1.0.2
+[12:55:28] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v1.1
+[12:55:28] [Server thread/INFO]: [SynkLibs] Loading SynkLibs v1.7.2
+[12:55:28] [Server thread/INFO]: [NoCheatPlus] Loading NoCheatPlus v3.16.0-RC-sMD5NET-b1134
+[12:55:28] [Server thread/INFO]: [NoCheatPlus] onLoad: Early set up of static API, configuration, logging.
+[12:55:28] [Server thread/INFO]: [NoCheatPlus] Logging system initialized.
+[12:55:28] [Server thread/INFO]: [NoCheatPlus] Detected Minecraft version: 1.12.2
+[12:55:28] [Server thread/INFO]: [LockChat] Loading LockChat v1.0.0
+[12:55:28] [Server thread/INFO]: [DeviceAuth] Loading DeviceAuth v1.0.0
+[12:55:28] [Server thread/INFO]: [CommandSpyPlus] Loading CommandSpyPlus v1.0.0
+[12:55:28] [Server thread/INFO]: [ChatAnnouncementPlugin] Loading ChatAnnouncementPlugin v1.0.1
+[12:55:28] [Server thread/INFO]: [HouseArrest] Loading HouseArrest v17.0
+[12:55:28] [Server thread/INFO]: [Vault] Loading Vault v1.7.3-b131
+[12:55:28] [Server thread/INFO]: [UltraPermissions] Loading UltraPermissions v5.3.1
+[12:55:28] [Server thread/INFO]: [PlayerPoints] Loading PlayerPoints v3.3.3
+[12:55:28] [Server thread/INFO]: [PlayerPoints] Initializing using RoseGarden v1.5.3
+[12:55:28] [Server thread/INFO]: [EaglerHostCorePlus] Loading EaglerHostCorePlus v1.2.3
+[12:55:28] [Server thread/INFO]: [LagAssist] Loading LagAssist v2.32.5
+[12:55:28] [Server thread/INFO]: [CrazyEnchantments] Loading CrazyEnchantments v1.8.1.0
+[12:55:28] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
+[12:55:28] [Server thread/INFO]: [AdvancedBan] Loading AdvancedBan v2.3.0
+[12:55:28] [Server thread/INFO]: [PlayerKits2] Loading PlayerKits2 v1.21.2
+[12:55:28] [Server thread/INFO]: [TAB] Loading TAB v6.0.2
+[12:55:28] [Server thread/INFO]: [SuperVanish] Loading SuperVanish v6.2.18
+[12:55:28] [Server thread/INFO]: [RollbackCore] Loading RollbackCore v2.5.2
+[12:55:28] [Server thread/INFO]: [AuthMe] Loading AuthMe v5.6.0-bCUSTOM
+[12:55:28] [Server thread/INFO]: [ReportsPlus] Loading ReportsPlus v1.0.0-1122
+[12:55:28] [Server thread/INFO]: [CombatLogX] Loading CombatLogX v11.6.0.0.1286
+[12:55:28] [Server thread/INFO]: [CombatLogX] Configuration version is recent, no major changes necessary.
+[12:55:28] [Server thread/INFO]: [CombatLogX] Loading expansions...
+[12:55:28] [Server thread/INFO]: [CombatLogX] There were no expansions to load.
+[12:55:28] [Server thread/INFO]: [DiscordSRV] Loading DiscordSRV v1.30.3
+[12:55:28] [Server thread/INFO]: [RegionCombatGuard] Loading RegionCombatGuard v1.0.0
+[12:55:28] [Server thread/INFO]: [EconomyShopGUI] Loading EconomyShopGUI v6.16.4
+[12:55:28] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[12:55:28] [Server thread/INFO]: [sApi] Enabling sApi v1.0
+[12:55:28] [Server thread/INFO]: [sApi] Successfully hooked into Vault Economy.
+[12:55:28] [Server thread/INFO]: [sApi] Successfully hooked into PlaceholderAPI.
+[12:55:28] [Server thread/INFO]: [sApi] Saved 2 default language files for sApi
+[12:55:28] [Server thread/INFO]: [sApi] Loaded language 'en' for plugin: sApi
+[12:55:28] [Server thread/INFO]: [sApi] sApi has been enabled successfully, providing services to other plugins.
+[12:55:28] [Server thread/INFO]: [Blue Slime Core] Enabling BlueSlimeCore v2.9.7.482
+[12:55:28] [Server thread/INFO]: [Blue Slime Core] Successfully loaded 3 language(s).
+[12:55:28] [Server thread/INFO]: [Blue Slime Core] Detected server as regular SpigotMC/PaperMC (not Folia)
+[12:55:28] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[12:55:28] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[12:55:28] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[12:55:28] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[12:55:28] [Server thread/INFO]: [UltraPermissions] Enabling UltraPermissions v5.3.1
+[12:55:28] [Server thread/INFO]: [UltraPermissions] Leaked by Chan @ BlackSpigot.com
+[12:55:28] [Server thread/INFO]: [UltraPermissions] Loading Plugin...
+[12:55:28] [Server thread/INFO]: [UltraPermissions] Hooked into Vault
+[12:55:28] [Server thread/INFO]: [UltraPermissions] Successfully loaded in 290 ms
+[12:55:28] [Server thread/INFO]: [PlayerPoints] Enabling PlayerPoints v3.3.3
+[12:55:29] [Server thread/INFO]: [PlayerPoints] Data handler connected using SQLite.
+[12:55:29] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[12:55:29] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[12:55:29] [Server thread/INFO]: Preparing level "world"
+[12:55:29] [Server thread/INFO]: -------- World Settings For [world] --------
+[12:55:29] [Server thread/INFO]: Mob Spawn Range: 4
+[12:55:29] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Vine Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[12:55:29] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:55:29] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[12:55:29] [Server thread/INFO]: Random Lighting Updates: false
+[12:55:29] [Server thread/INFO]: Structure Info Saving: true
+[12:55:29] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[12:55:29] [Server thread/INFO]: Max TNT Explosions: 100
+[12:55:29] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:55:29] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:55:29] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:55:29] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:55:29] [Server thread/INFO]: View Distance: 6
+[12:55:29] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:55:29] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:55:29] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:55:29] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:55:29] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[12:55:29] [Server thread/INFO]: Mob Spawn Range: 4
+[12:55:29] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Vine Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[12:55:29] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:55:29] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[12:55:29] [Server thread/INFO]: Random Lighting Updates: false
+[12:55:29] [Server thread/INFO]: Structure Info Saving: true
+[12:55:29] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[12:55:29] [Server thread/INFO]: Max TNT Explosions: 100
+[12:55:29] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:55:29] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:55:29] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:55:29] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:55:29] [Server thread/INFO]: View Distance: 6
+[12:55:29] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:55:29] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:55:29] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:55:29] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:55:29] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[12:55:29] [Server thread/INFO]: Mob Spawn Range: 4
+[12:55:29] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Cane Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Melon Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Vine Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[12:55:29] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[12:55:29] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[12:55:29] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[12:55:29] [Server thread/INFO]: Random Lighting Updates: false
+[12:55:29] [Server thread/INFO]: Structure Info Saving: true
+[12:55:29] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[12:55:29] [Server thread/INFO]: Max TNT Explosions: 100
+[12:55:29] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[12:55:29] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[12:55:29] [Server thread/INFO]: Item Despawn Rate: 6000
+[12:55:29] [Server thread/INFO]: Item Merge Radius: 2.5
+[12:55:29] [Server thread/INFO]: View Distance: 6
+[12:55:29] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[12:55:29] [Server thread/INFO]: Experience Merge Radius: 3.0
+[12:55:29] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[12:55:29] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[12:55:29] [Server thread/INFO]: Preparing start region for level 0 (Seed: -2261395702144708365)
+[12:55:29] [Server thread/INFO]: Preparing start region for level 1 (Seed: -2261395702144708365)
+[12:55:29] [Server thread/INFO]: Preparing start region for level 2 (Seed: -2261395702144708365)
+[12:55:29] [Server thread/INFO]: [ChatGames] Enabling ChatGames v1.0
+[12:55:29] [Server thread/INFO]: [ChatGames] Loaded games.
+[12:55:29] [Server thread/INFO]: [RegionPreserve] Enabling RegionPreserve v1.4.2
+[12:55:29] [Server thread/INFO]: [ChunkSpawnerLimiter] Enabling ChunkSpawnerLimiter v3.0.9
+[12:55:29] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.2
+[12:55:29] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[12:55:29] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: uperms [1.0.0]
+[12:55:29] [Server thread/INFO]: [UltraPermissions] Hooked into PlaceholderAPI
+[12:55:29] [Server thread/INFO]: [MCConsole] Enabling MCConsole v1.0.0
+[12:55:29] [Server thread/INFO]: [MCConsole] MCConsole starting — connecting to: wss://https://server-remote-control--s20064761.replit.app/plugin-ws
+[12:55:29] [Server thread/INFO]: [MCConsole] MCConsole enabled. Console streaming active.
+[12:55:29] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Connecting to wss://https://server-remote-control--s20064761.replit.app/plugin-ws
+[12:55:29] [Server thread/INFO]: [PlugMan] Enabling PlugMan v2.1.7
+[12:55:29] [pool-9-thread-1/WARN]: [MCConsole] [MCConsole] Connection failed: https
+[12:55:29] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Reconnecting in 5s...
+[12:55:29] [Server thread/INFO]: [NeuralNetworkAPI] Enabling NeuralNetworkAPI v1.0.6
+[12:55:29] [Server thread/INFO]: Found a new version v1.1.53 downloading now!!
+[12:55:29] [Server thread/INFO]: [CommandTimer] Enabling CommandTimer v8.17.1
+[12:55:29] [Server thread/INFO]: [CommandTimer] Using Bukkit scheduler adapter
+[12:55:29] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: commandtimer [8.17.1]
+[12:55:29] [Server thread/INFO]: [CommandTimer] CommandTimer hooked in PlaceholderAPI
+[12:55:29] [Server thread/INFO]: [CommandTimer] Server time : 12:55:29
+[12:55:29] [Server thread/INFO]: [CommandTimer] Server day : SUNDAY
+[12:55:29] [Server thread/INFO]: [CommandTimer] 8.17.1 loaded 0 tasks!
+[12:55:29] [Server thread/INFO]: [WildStacker] Enabling WildStacker v2026.1
+[12:55:29] [Server thread/INFO]: [WildStacker] ******** ENABLE START ********
+[12:55:29] [Server thread/INFO]: [WildStacker] Loading configuration started...
+[12:55:29] [Server thread/INFO]: [WildStacker]  - Stacking drops is disabled
+[12:55:29] [Server thread/INFO]: [WildStacker]  - Stacking entities is enabled
+[12:55:29] [Server thread/INFO]: [WildStacker]  - Stacking spawners is enabled
+[12:55:29] [Server thread/INFO]: [WildStacker]  - Stacking barrels is enabled
+[12:55:29] [Server thread/INFO]: [WildStacker] Loading configuration done (Took 37ms)
+[12:55:29] [Server thread/INFO]: [WildStacker] Loading loot-tables started...
+[12:55:29] [Server thread/INFO]: [WildStacker] [polar_bear_baby.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] [llama.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] [shulker.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] [zombie_baby.json] Couldn't load item with an invalid material ZOMBIE_HEAD.
+[12:55:29] [Server thread/INFO]: [WildStacker] [illusioner.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] [parrot.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] [vindicator.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] [vex.json] Couldn't load item with an invalid material WITHER_ROSE.
+[12:55:29] [Server thread/INFO]: [WildStacker] Loading loot-tables done (Took 7ms)
+[12:55:29] [Server thread/INFO]: [WildStacker] Loading messages started...
+[12:55:29] [Server thread/INFO]: [WildStacker]  - Found 70 messages in lang.yml.
+[12:55:29] [Server thread/INFO]: [WildStacker] Loading messages done (Took 2ms)
+[12:55:29] [Server thread/INFO]: [WildStacker] ******** ENABLE DONE ********
+[12:55:29] [Server thread/INFO]: [CustomPolls] Enabling CustomPolls v1.1.1
+[12:55:29] [Server thread/INFO]: [CustomPolls] Database set to 'FlatfileDatabase'
+[12:55:29] [Server thread/INFO]: [CustomPolls] Loaded 0 polls
+[12:55:29] [Server thread/INFO]: [CustomPolls] Beginning reminder task.
+[12:55:29] [Server thread/INFO]: [NoEndPortals] Enabling NoEndPortals v1.3
+[12:55:29] [Server thread/INFO]: [EaglerHostCore] Enabling EaglerHostCore v1.0.0
+[12:55:29] [Server thread/INFO]: [EaglerXServer] Enabling EaglercraftXServer v1.1.0
+[12:55:29] [Server thread/INFO]: [EaglerXServer] Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+[12:55:29] [Netty Epoll Server IO #0/INFO]: [EaglerXServer] Listener "default" injected into channel [id: 0xf991d6d8, L:/[0:0:0:0:0:0:0:0%0]:25565] successfully (Generic Netty method)
+[12:55:29] [Server thread/INFO]: [EaglerXServer] Connected to skin cache database successfully!
+[12:55:29] [Server thread/INFO]: [Suggestions] Enabling Suggestions v4.0
+[12:55:29] [Server thread/INFO]: [packetevents] Enabling packetevents v2.12.1
+[12:55:29] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[12:55:29] [Server thread/INFO]: [TreeCapitator] Enabling TreeCapitator v1.0
+[12:55:29] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release of PacketEvents. Your build: (2.12.1)
+[12:55:30] [Thread-9/INFO]: [CommandTimer] Checking for update...
+[12:55:30] [Thread-9/INFO]: [CommandTimer] Update found!
+[12:55:30] [Server thread/INFO]: [DupeTracker] Enabling DupeTracker v1.0.0
+[12:55:30] [Server thread/INFO]: [DupeTracker] SQLite database connected.
+[12:55:30] [Server thread/INFO]: [DupeTracker] Loaded 1492 persisted player profiles from database.
+[12:55:30] [Server thread/INFO]: [DupeTracker] DupeTracker enabled. Tracking all players.
+[12:55:30] [Server thread/INFO]: [AEF] Enabling AnarchyExploitFixes v2.7.12
+[12:55:30] [Server thread/INFO]: [AEF]                                                           
+[12:55:30] [Server thread/INFO]: [AEF]                                                           
+[12:55:30] [Server thread/INFO]: [AEF]      █████  ███████ ███████                               
+[12:55:30] [Server thread/INFO]: [AEF]     ██   ██ ██      ██             AnarchyExploitFixes    
+[12:55:30] [Server thread/INFO]: [AEF]     ███████ █████   █████            Made by moom0o       
+[12:55:30] [Server thread/INFO]: [AEF]     ██   ██ ██      ██             Rewritten by xGinko    
+[12:55:30] [Server thread/INFO]: [AEF]     ██   ██ ███████ ██                                    
+[12:55:30] [Server thread/INFO]: [AEF]                                                           
+[12:55:30] [Server thread/INFO]: [AEF]                                                           
+[12:55:30] [Server thread/INFO]: [AEF] Detected Paper 1.12.2
+[12:55:30] [Server thread/INFO]: [AEF] Registering Permissions
+[12:55:30] [Server thread/INFO]: [AEF] Loading Data Storage
+[12:55:30] [Server thread/INFO]: [AEF] Loading Config
+[12:55:30] [pool-12-thread-1/WARN]: [AEF] Running an UNKNOWN release version.
+[12:55:30] [pool-12-thread-1/WARN]: [AEF] If you've changed the version yourself, you can ignore this.
+[12:55:30] [pool-12-thread-1/WARN]: [AEF] Otherwise, you should verify the source of the jar.
+[12:55:30] [Server thread/INFO]: [AEF] Loading Translations
+[12:55:30] [Server thread/INFO]: [AEF] da_dk, de_at, de_ch, de_de, 
+[12:55:30] [Server thread/INFO]: [AEF] en_gb, en_us, es_es, fr_fr, 
+[12:55:30] [Server thread/INFO]: [AEF] it_it, ko_kr, pl_pl, pt_br, 
+[12:55:30] [Server thread/INFO]: [AEF] ro_ro, ru_ru, tr_tr, uk_ua, 
+[12:55:30] [Server thread/INFO]: [AEF] vi_vn, zh_cn
+[12:55:30] [Server thread/INFO]: [AEF] Loaded 18 translations.
+[12:55:30] [Server thread/INFO]: [AEF] Loading Metrics
+[12:55:30] [Server thread/INFO]: [AEF] Done.
+[12:55:30] [Server thread/INFO]: [BlissGems] Enabling BlissGems v11.4.2
+[12:55:30] [Server thread/INFO]: [BlissGems] [BlissGems] Data is up to date (v2).
+[12:55:30] [Server thread/WARN]: java.lang.Throwable: Warning: A plugin is creating a recipe using a Deprecated method. This will cause you to receive warnings stating 'Tried to load unrecognized recipe: bukkit:<ID>'. Please ask the author to give their recipe a static key using NamespacedKey.
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.inventory.ShapedRecipe.<init>(ShapedRecipe.java:26)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.listeners.UpgraderListener.registerRecipes(UpgraderListener.java:33)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.listeners.UpgraderListener.<init>(UpgraderListener.java:27)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.BlissGems.onEnable(BlissGems.java:57)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:264)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:311)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:402)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugin(CraftServer.java:395)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:344)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.t(MinecraftServer.java:462)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.l(MinecraftServer.java:423)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.a(MinecraftServer.java:361)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:285)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660)
+[12:55:30] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[12:55:30] [Server thread/WARN]: java.lang.Throwable: Warning: A plugin is creating a recipe using a Deprecated method. This will cause you to receive warnings stating 'Tried to load unrecognized recipe: bukkit:<ID>'. Please ask the author to give their recipe a static key using NamespacedKey.
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.inventory.ShapedRecipe.<init>(ShapedRecipe.java:26)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.listeners.UpgraderListener.registerRecipes(UpgraderListener.java:40)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.listeners.UpgraderListener.<init>(UpgraderListener.java:27)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.BlissGems.onEnable(BlissGems.java:57)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:264)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:311)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:402)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugin(CraftServer.java:395)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:344)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.t(MinecraftServer.java:462)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.l(MinecraftServer.java:423)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.a(MinecraftServer.java:361)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:285)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660)
+[12:55:30] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[12:55:30] [Server thread/WARN]: java.lang.Throwable: Warning: A plugin is creating a recipe using a Deprecated method. This will cause you to receive warnings stating 'Tried to load unrecognized recipe: bukkit:<ID>'. Please ask the author to give their recipe a static key using NamespacedKey.
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.inventory.ShapedRecipe.<init>(ShapedRecipe.java:26)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.listeners.UpgraderListener.registerRecipes(UpgraderListener.java:47)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.listeners.UpgraderListener.<init>(UpgraderListener.java:27)
+[12:55:30] [Server thread/WARN]: 	at fun.obriy.blissgems.BlissGems.onEnable(BlissGems.java:57)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:264)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:311)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:402)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugin(CraftServer.java:395)
+[12:55:30] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:344)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.t(MinecraftServer.java:462)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.l(MinecraftServer.java:423)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.a(MinecraftServer.java:361)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:285)
+[12:55:30] [Server thread/WARN]: 	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660)
+[12:55:30] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[12:55:30] [Server thread/INFO]: [BlissGems] [RECIPES] Registered Upgrader, Trader, Energy Bottle recipes.
+[12:55:30] [Server thread/INFO]: [BlissGems] BlissGems v11 enabled! 2968 player(s) loaded.
+[12:55:30] [Server thread/INFO]: [CommandBlocker] Enabling CommandBlocker v1.7.2
+[12:55:30] [Server thread/INFO]: [CommandBlocker] PlaceholderAPI detected. Enabling hook...
+[12:55:30] [Server thread/WARN]: [CommandBlocker] PlayerCommandSendEvent not found. Disabling tab completion blocking.
+[12:55:30] [Server thread/INFO]: [ClearLag] Enabling ClearLag v3.2.2
+[12:55:30] [Server thread/INFO]: [ClearLag] Using version-adapter: LegacyVersionAdapter
+[12:55:30] [Server thread/INFO]: [ClearLag] Loading modules...
+[12:55:30] [Server thread/INFO]: [ClearLag] Modules enabed, loading config values
+[12:55:30] [Server thread/INFO]: [ClearLag] Modules have been loaded!
+[12:55:30] [Server thread/INFO]: [ClearLag] Clearlag is now enabled!
+[12:55:30] [Thread-13/INFO]: [ClearLag] Checking for updates compatible with your bukkit version [1.12]...
+[12:55:30] [Server thread/INFO]: [CMILib] Enabling CMILib v1.5.7.5
+[12:55:30] [Thread-13/INFO]: [ClearLag] No updates found!
+[12:55:31] [Server thread/INFO]: Server version: v1_12_R1 - 1.12.2 - paper  git-Beast-"95dc571" (MC: 1.12.2)
+[12:55:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: cmil [1.5.7.5]
+[12:55:31] [Server thread/INFO]: PlaceholderAPI hooked.
+[12:55:31] [Server thread/INFO]: Updated (EN) language file. Took 14ms
+[12:55:31] [Server thread/INFO]: [SetSpawn] Enabling SetSpawn v1.5
+[12:55:31] [Server thread/INFO]: =====================
+[12:55:31] [Server thread/INFO]: =======[Spawn] =======
+[12:55:31] [Server thread/INFO]: Coded by _SpartanMX_
+[12:55:31] [Server thread/INFO]: =====================
+[12:55:31] [Server thread/INFO]: [ajAntiXray] Enabling ajAntiXray v2.0.5
+[12:55:31] [Server thread/INFO]: ajAntiXray v2.0.5 made by ajgeiss0702 has been enabled!
+[12:55:31] [Server thread/INFO]: [EnderChest] Enabling EnderChest v1.0.2
+[12:55:31] [Server thread/INFO]: [EnderChest] ------------------------------
+[12:55:31] [Server thread/INFO]: [EnderChest] ON EnderChest Version 1.0.1
+[12:55:31] [Server thread/INFO]: [EnderChest] GitHub: https://github.com/HappyRogelio7/
+[12:55:31] [Server thread/INFO]: [EnderChest] Repositories: https://github.com/HappyRogelio7/EnderChest-Plugin-Command-MC
+[12:55:31] [Server thread/INFO]: [EnderChest] ------------------------------
+[12:55:31] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v1.1
+[12:55:31] [Server thread/INFO]: [Multiverse-Core] 3 - World(s) loaded.
+[12:55:31] [Server thread/INFO]: [RegionPreserve] Loaded regions![RegionPreserve] RegionPreserve enabled!false
+[12:55:31] [Server thread/INFO]: [Multiverse-Core] Version 1.1 (API v20) Enabled - By Rigby, fernferret, lithium3141 and main--
+[12:55:31] [Server thread/INFO]: [SynkLibs] Enabling SynkLibs v1.7.2
+[12:55:31] [Server thread/ERROR]: Error occurred while enabling SynkLibs v1.7.2 (Is it up to date?)
+com.google.gson.JsonSyntaxException: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+	at com.google.gson.Gson.fromJson(Gson.java:899) ~[server.jar:git-Beast-"95dc571"]
+	at com.google.gson.Gson.fromJson(Gson.java:825) ~[server.jar:git-Beast-"95dc571"]
+	at cc.synkdev.synkLibs.bukkit.Lang.load(Lang.java:124) ~[?:?]
+	at cc.synkdev.synkLibs.bukkit.Lang.init(Lang.java:94) ~[?:?]
+	at cc.synkdev.synkLibs.bukkit.SynkLibs.onEnable(SynkLibs.java:55) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:264) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:311) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:402) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugin(CraftServer.java:395) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:344) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.t(MinecraftServer.java:462) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.l(MinecraftServer.java:423) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.a(MinecraftServer.java:361) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:285) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.IllegalStateException: Expected BEGIN_OBJECT but was STRING at line 1 column 1 path $
+	at com.google.gson.stream.JsonReader.beginObject(JsonReader.java:385) ~[server.jar:git-Beast-"95dc571"]
+	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:183) ~[server.jar:git-Beast-"95dc571"]
+	at com.google.gson.internal.bind.MapTypeAdapterFactory$Adapter.read(MapTypeAdapterFactory.java:145) ~[server.jar:git-Beast-"95dc571"]
+	at com.google.gson.Gson.fromJson(Gson.java:887) ~[server.jar:git-Beast-"95dc571"]
+	... 15 more
+[12:55:31] [Server thread/INFO]: [SynkLibs] Disabling SynkLibs v1.7.2
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Enabling NoCheatPlus v3.16.0-RC-sMD5NET-b1134
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] McAccess set to: 1.12-1.12.2 / Spigot-CB-1.12_R1
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.5 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.6.1 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.7.2 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.8 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.9 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.10 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.11 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Added block-info for Minecraft 1.12 blocks.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Inventory checks: FastConsume is available, disabled InstantEat.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Packet level access: ProtocolLib is not available.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Force disable FastHeal on Minecraft 1.9 and later.
+[12:55:31] [Server thread/INFO]: [NoCheatPlus] Version 3.16.0-RC-sMD5NET-b1134 is enabled.
+[12:55:31] [Server thread/INFO]: [LockChat] Enabling LockChat v1.0.0
+[12:55:31] [Server thread/INFO]: [LockChat] LockChat has been enabled.
+[12:55:31] [Server thread/INFO]: [DeviceAuth] Enabling DeviceAuth v1.0.0
+[12:55:31] [Server thread/INFO]: [DeviceAuth] DeviceAuth enabled. Secret key is set.
+[12:55:31] [Server thread/INFO]: [CommandSpyPlus] Enabling CommandSpyPlus v1.0.0
+[12:55:31] [Server thread/WARN]: [CommandSpyPlus] Could not save language.yml to plugins/CommandSpyPlus/language.yml because language.yml already exists.
+[12:55:31] [Server thread/INFO]: [CommandSpyPlus] CommandSpyPlus enabled.
+[12:55:31] [Server thread/INFO]: [ChatAnnouncementPlugin] Enabling ChatAnnouncementPlugin v1.0.1
+[12:55:31] [Server thread/INFO]: [ChatAnnouncementPlugin] [ChatAnnouncementPlugin] Made with love by Emilia
+[12:55:31] [Server thread/INFO]: [ChatAnnouncementPlugin] [ChatAnnouncementPlugin] Trans lives matter! :3
+[12:55:31] [Server thread/INFO]: [HouseArrest] Enabling HouseArrest v17.0
+[12:55:31] [Server thread/INFO]: [HouseArrest] HouseArrest enabled. Active arrests: 1, allowlisted commands: 6
+[12:55:31] [Server thread/INFO]: [EaglerHostCorePlus] Enabling EaglerHostCorePlus v1.2.3
+[12:55:31] [Server thread/INFO]: [EaglerHostCorePlus] Plugin enabled! Plugin functions will run on player join.
+[12:55:31] [Server thread/INFO]: [LagAssist] Enabling LagAssist v2.32.5
+[12:55:31] [Server thread/INFO]: LagAssist » Enabling Systems:
+[12:55:31] [Server thread/INFO]:     [✔] Economy manager
+[12:55:31] [Server thread/INFO]:     [✔] Smart Mob Tools.
+[12:55:31] [Server thread/INFO]:     [✔] MicroFeatures.
+[12:55:31] [Server thread/INFO]:     [✔] Hopper Manager.
+[12:55:31] [Server thread/INFO]:     [✔] Redstone Culler.
+[12:55:31] [Server thread/INFO]:     [✔] Physics-Tweaker.
+[12:55:31] [Server thread/INFO]:     [✔] Lag Monitor.
+[12:55:31] [Server thread/INFO]:     [✔] MapVisualizer.
+[12:55:31] [Server thread/ERROR]: Error occurred while enabling LagAssist v2.32.5 (Is it up to date?)
+java.lang.NoSuchFieldError: Class org.bukkit.Material does not have member field 'org.bukkit.Material FILLED_MAP'
+	at org.alvindimas05.lagassist.MonTools.createMapItem(MonTools.java:83) ~[?:?]
+	at org.alvindimas05.lagassist.MonTools.Enabler(MonTools.java:44) ~[?:?]
+	at org.alvindimas05.lagassist.Main.EnableClasses(Main.java:86) ~[?:?]
+	at org.alvindimas05.lagassist.Main.onEnable(Main.java:66) ~[?:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:264) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.java.JavaPluginLoader.enablePlugin(JavaPluginLoader.java:311) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:402) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugin(CraftServer.java:395) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.craftbukkit.v1_12_R1.CraftServer.enablePlugins(CraftServer.java:344) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.t(MinecraftServer.java:462) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.l(MinecraftServer.java:423) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.a(MinecraftServer.java:361) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:285) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:660) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+[12:55:31] [Server thread/INFO]: [LagAssist] Disabling LagAssist v2.32.5
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Enabling CrazyEnchantments v1.8.1.0
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the config.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded config.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the BlockList.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded BlockList.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the Data.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded Data.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the Enchantments.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded Enchantments.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the GKitz.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded GKitz.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the Messages.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded Messages.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the Enchantment-Types.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded Enchantment-Types.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the Signs.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded Signs.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Loading the Tinker.yml
+[12:55:31] [Server thread/INFO]: [CrazyEnchantments] Successfully loaded Tinker.yml
+[12:55:31] [Thread-14/WARN]: [NBTAPI] [NBTAPI] The NBT-API located at 'package me.badbones69.crazyenchantments.plugin.lib.de.tr7zw.changeme.nbtapi' seems to be outdated!
+[12:55:31] [Thread-14/WARN]: [NBTAPI] [NBTAPI] Current Version: '2.11.1' Newest Version: 2.15.7'
+[12:55:31] [Thread-14/WARN]: [NBTAPI] [NBTAPI] Please update the NBTAPI or the plugin that contains the api(nag the mod author when the newest release has an old version, not the NBTAPI dev)!
+[12:55:31] [Server thread/INFO]: Crazy Enchantment Hooks
+[12:55:31] [Server thread/INFO]: NO_CHEAT_PLUS: Enabled
+[12:55:31] [Server thread/INFO]: VAULT: Enabled
+[12:55:31] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[12:55:31] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[12:55:31] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected 1.9-1.12.2 Spawn Egg Provider as the provider for SpawnEggProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Legacy Damage Event Provider as the provider for DamageEventProvider
+[12:55:31] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Fixed Height World Info Provider as the provider for WorldInfoProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Legacy Banner Meta Provider as the provider for BannerDataProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Reflection Persistent Data Container Provider as the provider for PersistentDataProvider
+[12:55:31] [Server thread/INFO]: [Essentials] No provider found for TickCountProvider, but it is nullable
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
+[12:55:31] [Server thread/INFO]: [Essentials] No provider found for SignDataProvider, but it is nullable
+[12:55:31] [Server thread/INFO]: [Essentials] No provider found for SerializationProvider, but it is nullable
+[12:55:31] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[12:55:31] [Server thread/INFO]: [Essentials] No provider found for ContainerProvider, but it is nullable
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Selected Reflection Server State Provider as the provider for ServerStateProvider
+[12:55:31] [Server thread/INFO]: [Essentials] No provider found for MaterialTagProvider, but it is nullable
+[12:55:31] [Server thread/INFO]: [Essentials] Selected 1.9-1.20.4 Potion Meta Provider as the provider for PotionMetaProvider
+[12:55:31] [Server thread/INFO]: [Essentials] Loaded 853 items from items.csv.
+[12:55:31] [Server thread/INFO]: [Essentials] Using locale en
+[12:55:31] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[12:55:31] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[12:55:31] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[12:55:31] [Server thread/INFO]: [Essentials] Using Vault based permissions (generic)
+[12:55:31] [Server thread/INFO]: [AdvancedBan] Enabling AdvancedBan v2.3.0
+[12:55:31] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Starting...
+[12:55:32] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.pool.PoolBase] HikariPool-1 - Driver does not support get/set network timeout for connections. (feature not supported)
+[12:55:32] [Server thread/INFO]: [me.leoko.advancedban.shaded.com.zaxxer.hikari.HikariDataSource] HikariPool-1 - Start completed.
+[12:55:32] [Server thread/INFO]: 
+ 
+[]=====[Enabling AdvancedBan]=====[]
+| Information:
+|   Name: AdvancedBan
+|   Developer: Leoko
+|   Version: 2.3.0
+|   Storage: HSQLDB (local)
+| Support:
+|   Github: https://github.com/DevLeoko/AdvancedBan/issues
+|   Discord: https://discord.gg/ycDG6rS
+| Twitter: @LeokoGar
+| Update:
+|   You have the newest version
+[]================================[]
+ 
+[12:55:32] [Server thread/INFO]: [PlayerKits2] Enabling PlayerKits2 v1.21.2
+[12:55:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: playerkits [1.21.2]
+[12:55:32] [Server thread/INFO]: [PlayerKits²] Has been enabled! Version: 1.21.2
+[12:55:32] [Server thread/INFO]: [PlayerKits²] Thanks for using my plugin!   ~Ajneb97
+[12:55:32] [Server thread/INFO]: There is a new version available. (1.22.2)
+[12:55:32] [Server thread/INFO]: You can download it at: https://modrinth.com/plugin/playerkits-2
+[12:55:32] [Server thread/INFO]: [TAB] Enabling TAB v6.0.2
+[12:55:32] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.v1_12_R1.NMSImplementationProvider
+[12:55:32] [Server thread/INFO]: [TAB] Enabled in 85ms
+[12:55:32] [Server thread/INFO]: [SuperVanish] Enabling SuperVanish v6.2.18
+[12:55:32] [Server thread/INFO]: [SuperVanish] Please install ProtocolLib to be able to use all SuperVanish features: https://www.spigotmc.org/resources/protocollib.1997/
+[12:55:32] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: supervanish [6.2.18]
+[12:55:32] [Server thread/INFO]: [SuperVanish] Hooked into PlaceholderAPI
+[12:55:32] [Server thread/INFO]: [SuperVanish] Hooked into Essentials
+[12:55:32] [Server thread/INFO]: [RollbackCore] Enabling RollbackCore v2.5.2
+[12:55:32] [Server thread/INFO]: [RollbackCore] Configs loaded!
+[12:55:32] [Server thread/INFO]: [AuthMe] Enabling AuthMe v5.6.0-bCUSTOM
+[12:55:32] [Server thread/INFO]: [AuthMe] SQLite Setup finished
+[12:55:32] [Server thread/INFO]: [AuthMe] Hooked into Vault!
+[12:55:32] [Server thread/INFO]: [AuthMe] Hooked successfully into Essentials
+[12:55:32] [Server thread/INFO]: [AuthMe] Hooked successfully into Multiverse-Core
+[12:55:32] [Server thread/INFO]: [AuthMe] Essentials spawn file not found: '/minecraft/plugins/Essentials/spawn.yml'
+[12:55:32] [Server thread/WARN]: [AuthMe] WARNING! The protectInventory feature requires ProtocolLib! Disabling it...
+[12:55:32] [Server thread/INFO]: [AuthMe] AuthMe 5.6.0 build n.CUSTOM successfully enabled!
+[12:55:32] [Server thread/INFO]: [ReportsPlus] Enabling ReportsPlus v1.0.0-1122
+[12:55:32] [Server thread/INFO]: [ReportsPlus] ReportsPlus v1.0.0 enabled!
+[12:55:32] [Server thread/INFO]: [CombatLogX] Enabling CombatLogX v11.6.0.0.1286
+[12:55:32] [Server thread/INFO]: [CombatLogX] Successfully loaded 29 language(s).
+[12:55:32] [Server thread/INFO]: [CombatLogX] Detected server as regular SpigotMC/PaperMC (not Folia)
+[12:55:32] [Server thread/INFO]: CombatLogX was loaded successfully.
+[12:55:32] [Server thread/INFO]: [CombatLogX] Enabling expansions...
+[12:55:32] [Server thread/INFO]: [CombatLogX] There were no expansions to enable.
+[12:55:32] [Server thread/INFO]: CombatLogX was enabled successfully.
+[12:55:32] [Server thread/INFO]: [DiscordSRV] Enabling DiscordSRV v1.30.3
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] Enabling RegionCombatGuard v1.0.0
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [RegionPreserveHook] YAML: loaded 12 region(s) from regions.yml → [adminbase, test, winner_podium, winnerspodium, oldspawn, spleef_lobby, spleef_game, casino, lowerice, Spawn, AdminHouse, upperice]
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [RegionPreserveHook] ═══ Hook Summary ═══
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [RegionPreserveHook]  YAML strategy:       ✓ ACTIVE (12 regions cached)
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [RegionPreserveHook]  Reflection strategy: ✓ ACTIVE
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [RegionPreserveHook]    containment checks: [PlayersInRegion, isLocationInRegion()]
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [RegionPreserveHook]    name resolver: field:name
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [CombatLogXHook] Found CombatLogX 11.6.0.0.1286 (class: com.github.sirblobman.combatlogx.CombatPlugin)
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [CombatLogXHook] Hooked via [getCombatManager] → isInCombat(Player)
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] [CustomRegionManager] Loaded 1 plugin region(s): [zone1]
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] Successfully hooked into RegionPreserve.
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] Successfully hooked into CombatLogX.
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] RP protected regions (1): [Spawn]
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] Plugin regions (1): [zone1]
+[12:55:32] [Server thread/INFO]: [RegionCombatGuard] RegionCombatGuard enabled.
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.16.4
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initializing bukkit meta...
+[12:55:32] [DiscordSRV - Initialization/ERROR]: [DiscordSRV] No bot token has been set in the config; a bot token is required to connect to Discord.
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 11 section configs from /sections/
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 11 shop configs from /shops/
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Successfully hooked into Vault and using EssentialsX Economy as economy provider
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 1 economy provider(s) for all 11 shop sections.
+[12:55:32] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating the configurations because a newer version has been found...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Successfully updated configs to v2.0.2.0
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using minecraft version 1.12.2...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Spawner provider set to AUTO in config
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Automatically searching for compatible spawner provider....
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: WildStacker found, integrating...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using WildStacker as spawner provider.
+[12:55:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: esgui [1.1.0]
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Debug mode is enabled.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Loading all items...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Cannot find lore format for item-stock inside config.yml, using default...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Cannot find lore format for sell-limit inside config.yml, using default...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Cannot find lore format for item-stock inside config.yml, using default...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Cannot find lore format for sell-limit inside config.yml, using default...
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Redstone.yml at location: page1.items.15
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Dyes.yml at location: page2.items.Rawbeef
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Dyes.yml at location: page2.items.Rawcoc
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Dyes.yml at location: page2.items.blackflower
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Ores.yml at location: page1.items.7
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Ores.yml at location: page1.items.copblock
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page1.items.2
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page1.items.10
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page1.items.14
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page1.items.18
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page1.items.19
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page2.items.2
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This enchantment is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Enchantments.yml at location: page2.items.4
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Nether.yml at location: page1.items.8
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Nether.yml at location: page1.items.12
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Nether.yml at location: page1.items.13
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Nether.yml at location: page1.items.15
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Nether.yml at location: page1.items.16
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Nether.yml at location: page1.items.scrapnt
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Mobs.yml at location: page1.items.Phantom
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Mobs.yml at location: page1.items.19
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Misc.yml at location: page1.items.2
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Misc.yml at location: page1.items.4
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Misc.yml at location: page1.items.11
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Misc.yml at location: page1.items.14
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Misc.yml at location: page1.items.16
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Misc.yml at location: page1.items.makeemfree
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Could not get the spawner type of the item.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Spawners.yml at location: page1.items.20
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Farming.yml at location: page1.items.kelp
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Farming.yml at location: page1.items.Honey
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Farming.yml at location: page1.items.SwBerries
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: This item material is not supported in this minecraft version.
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [WARN]: In shops config /shops/Farming.yml at location: page1.items.Bam
+[12:55:33] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Initialized - Took 128ms to complete
+[12:55:33] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: There is an update available for EconomyShopGUI, you are running v6.16.4 but found v7.0.3.
+[12:55:33] [ESGUI_UTIL_THREAD #0/INFO]: [EconomyShopGUI] [INFO]: Download at: https://www.spigotmc.org/resources/economyshopgui.69927/
+[12:55:33] [Server thread/INFO]: Done (3.896s)! For help, type "help" or "?"
+[12:55:33] [Craft Scheduler Thread - 9/INFO]: [NoCheatPlus] Added hook: AllViolations(NCP) [1.0].
+[12:55:33] [Craft Scheduler Thread - 12/INFO]: [AuthMe] Downloading GEO IP database, because the old database is older than 30 days or doesn't exist
+[12:55:33] [Craft Scheduler Thread - 11/INFO]: [Essentials] Fetching version information...
+[12:55:33] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: playerpoints [3.3.3]
+[12:55:33] [Server thread/INFO]: [WildStacker] Loading providers started...
+[12:55:33] [Server thread/INFO]: [WildStacker]  - Couldn't find any spawners providers, using default one.
+[12:55:33] [Server thread/INFO]: [WildStacker] Using Vault as an economy provider.
+[12:55:33] [Server thread/INFO]: [WildStacker] Loading providers done (Took 4ms)
+[12:55:33] [Server thread/INFO]: [NoCheatPlus] Post-enable running...
+[12:55:33] [Craft Scheduler Thread - 0/INFO]: [PlayerPoints] An update for PlayerPoints (v3.3.4) is available! You are running v3.3.3.
+[12:55:33] [Craft Scheduler Thread - 12/WARN]: [AuthMe] No MaxMind credentials found in the configuration file! GeoIp protections will be disabled.
+[12:55:33] [Craft Scheduler Thread - 12/INFO]: [AuthMe] There is no newer GEO IP database uploaded to MaxMind. Using the old one for now.
+[12:55:33] [Craft Scheduler Thread - 12/WARN]: [AuthMe] Could not download GeoLiteAPI database [FileNotFoundException]: plugins/AuthMe/GeoLite2-Country.mmdb (No such file or directory)
+[12:55:33] [Craft Scheduler Thread - 6/INFO]: [EaglerXServer] Reloaded certificate: /minecraft/plugins/EaglercraftXServer/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[12:55:33] [Craft Scheduler Thread - 6/WARN]: [EaglerXServer] Update certificate was loaded: $dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[12:55:33] [Craft Scheduler Thread - 3/INFO]: [Blue Slime Core]  
+[12:55:33] [Craft Scheduler Thread - 3/INFO]: [Blue Slime Core] [Update Checker] There are no updates available for plugin 'CombatLogX'.
+[12:55:33] [Craft Scheduler Thread - 7/INFO]: New version of CMILib was detected. Please update it (1.5.7.5 -> 1.5.9.6)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: java.io.FileNotFoundException: https://github.com/ZombieStriker/PluginConstructorAPI/releases/download/v1.1.53/PluginConstructorAPI.jar
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:2024)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1629)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/java.net.URL.openStream(URL.java:1325)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at me.zombie_striker.nnmain.GithubDependDownloader$1.run(GithubDependDownloader.java:68)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftTask.run(CraftTask.java:58)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at org.bukkit.craftbukkit.v1_12_R1.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:52)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+[12:55:33] [Craft Scheduler Thread - 5/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[12:55:33] [Netty Epoll Server IO #1/INFO]: [EaglerXServer] Refreshed update certificate: https://eaglercraft.com/backup.cert
+[12:55:33] [Netty Epoll Server IO #2/INFO]: [EaglerXServer] Refreshed update certificate: https://deev.is/eagler/backup.cert
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Blue Slime Core]  
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Blue Slime Core] [Update Checker] Found a possible update for plugin 'BlueSlimeCore'.
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Blue Slime Core] [Update Checker] Local Version: 2.9.7.482
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Blue Slime Core] [Update Checker] Remote Version: 2.9.8.504
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Blue Slime Core] [Update Checker] Download Link: https://hangar.papermc.io/SirBlobman/BlueSlimeCore
+[12:55:33] [Server thread/INFO]: [NoCheatPlus] Post-enable finished.
+[12:55:33] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[12:55:33] [Server thread/INFO]: [DiscordSRV] Disabling DiscordSRV v1.30.3
+[12:55:33] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[12:55:33] [pool-28-thread-1/WARN]: [DiscordSRV] 
+
+The current build of DiscordSRV is outdated by 9 commits! Get the latest build at your favorite distribution center.
+
+Modrinth: https://modrinth.com/plugin/discordsrv/
+Github: https://github.com/DiscordSRV/DiscordSRV/releases/
+Direct Download: https://get.discordsrv.com/
+
+[12:55:33] [Server thread/INFO]: [WildStacker] Trying to connect to local database (SQLite)...
+[12:55:33] [Server thread/INFO]: [WildStacker] Successfully established connection with local database!
+[12:55:33] [Server thread/INFO]: [WildStacker] Starting to load entities...
+[12:55:33] [Server thread/INFO]: [WildStacker] Loading entities done! Took 0 ms.
+[12:55:33] [Server thread/INFO]: [WildStacker] Starting to load items...
+[12:55:33] [Server thread/INFO]: [WildStacker] Loading items done! Took 1 ms.
+[12:55:33] [Server thread/INFO]: [WildStacker] Starting to load spawners...
+[12:55:33] [Server thread/INFO]: [WildStacker] Loading spawners done! Took 1 ms.
+[12:55:33] [Server thread/INFO]: [WildStacker] Starting to load barrels...
+[12:55:33] [Server thread/INFO]: [WildStacker] Loading barrels done! Took 1 ms.
+[12:55:33] [Craft Scheduler Thread - 1/INFO]: [UltraPermissions] Translations successfully loaded & applied
+[12:55:33] [Server thread/INFO]: [SuperVanish] Your current version of SuperVanish is outdated - New version: '6.3.0'; Currently: '6.2.18'
+[12:55:33] [Server thread/INFO]: 0 placeholder hook(s) registered!
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Vault] Checking for Updates ... 
+[12:55:33] [Craft Scheduler Thread - 2/INFO]: [Vault] No new version available
+[12:55:34] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that PlayerPoints has an update available. Current Version: 3.3.3 -> New Version: 3.3.4
+[12:55:34] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that SetSpawn has an update available. Current Version: 1.5 -> New Version: 2.5
+[12:55:34] [User Authenticator #1/INFO]: UUID of player pro_king590 is 27425458-b752-39b3-9066-36fe1707fec8
+[12:55:34] [Craft Scheduler Thread - 1/INFO]: [UltraPermissions] Loading Permission Database...
+[12:55:34] [Craft Scheduler Thread - 1/INFO]: [UltraPermissions] - 900 Permissions extracted from .jars
+[12:55:34] [Craft Scheduler Thread - 1/INFO]: [UltraPermissions] - 7560 Permissions downloaded from the Cloud
+[12:55:34] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that CrazyEnchantments has an update available. Current Version: 1.8.1.0 -> New Version: 1.8.1.1
+[12:55:34] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that ChunkSpawnerLimiter has an update available. Current Version: 3.0.9 -> New Version: 5.0.1
+[12:55:34] [Server thread/ERROR]: Could not pass event PlayerJoinEvent to TAB v6.0.2
+java.lang.ExceptionInInitializerError: null
+	at me.neznamy.tab.platforms.bukkit.v1_12_R1.NMSImplementationProvider.newTabListEntryTracker(NMSImplementationProvider.java:45) ~[?:?]
+	at me.neznamy.tab.platforms.bukkit.BukkitEventListener.onJoin(BukkitEventListener.java:47) ~[?:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor539.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:70) ~[server.jar:git-Beast-"95dc571"]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:70) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:510) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.PlayerList.onPlayerJoin(PlayerList.java:374) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.PlayerList.a(PlayerList.java:186) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.LoginListener.e(LoginListener.java:76) ~[server.jar:git-Beast-"95dc571"]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at net.lax1dude.eaglercraft.backend.server.bukkit.async.PlayerPostLoginInjector.lambda$wrapLoginListener$2(PlayerPostLoginInjector.java:485) ~[?:?]
+	at net.minecraft.server.v1_12_R1.LoginListener.EaglerClassProxy4188703599269573.e(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.NetworkManager.a(NetworkManager.java:476) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.ServerConnection.c(ServerConnection.java:166) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:1053) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:419) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:858) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:742) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.IllegalStateException: Class net.minecraft.server.v1_12_R1.PacketPlayOutPlayerInfo$EnumPlayerInfoAction is expected to have 1 field of type com.mojang.authlib.GameProfile, but has 0: []
+	at me.neznamy.tab.shared.util.ReflectionUtils.getOnlyField(ReflectionUtils.java:154) ~[?:?]
+	at me.neznamy.tab.platforms.bukkit.v1_12_R1.NMSTabListEntryTracker.<clinit>(NMSTabListEntryTracker.java:23) ~[?:?]
+	... 21 more
+[12:55:34] [Server thread/INFO]: pro_king590[/98.114.224.117:16158] logged in with entity id 59 at ([world]31270.30000001192, 5.0, -3000590.300000012)
+[12:55:34] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Connecting to wss://https://server-remote-control--s20064761.replit.app/plugin-ws
+[12:55:34] [pool-9-thread-1/WARN]: [MCConsole] [MCConsole] Connection failed: https
+[12:55:34] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Reconnecting in 5s...
+[12:55:34] [Server thread/INFO]: [BlissGems] pro_king590 joined | Gem:Puff | Tier:1 | Energy:0
+[12:55:34] [Server thread/INFO]: [BlissGems] pro_king590 joined | Gem:Puff | Tier:1 | Energy:0
+[12:55:37] [User Authenticator #1/INFO]: UUID of player noob_noob_noob09 is 08b55e51-f189-3f10-89ea-8cfd8b170ff7
+[12:55:37] [Server thread/ERROR]: Could not pass event PlayerJoinEvent to TAB v6.0.2
+java.lang.NoClassDefFoundError: Could not initialize class me.neznamy.tab.platforms.bukkit.v1_12_R1.NMSTabListEntryTracker
+	at me.neznamy.tab.platforms.bukkit.v1_12_R1.NMSImplementationProvider.newTabListEntryTracker(NMSImplementationProvider.java:45) ~[?:?]
+	at me.neznamy.tab.platforms.bukkit.BukkitEventListener.onJoin(BukkitEventListener.java:47) ~[?:?]
+	at com.destroystokyo.paper.event.executor.asm.generated.GeneratedEventExecutor539.execute(Unknown Source) ~[?:?]
+	at org.bukkit.plugin.EventExecutor$2.execute(EventExecutor.java:70) ~[server.jar:git-Beast-"95dc571"]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:70) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:62) ~[server.jar:git-Beast-"95dc571"]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:510) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.PlayerList.onPlayerJoin(PlayerList.java:374) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.PlayerList.a(PlayerList.java:186) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.LoginListener.e(LoginListener.java:76) ~[server.jar:git-Beast-"95dc571"]
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at net.lax1dude.eaglercraft.backend.server.bukkit.async.PlayerPostLoginInjector.lambda$wrapLoginListener$2(PlayerPostLoginInjector.java:485) ~[?:?]
+	at net.minecraft.server.v1_12_R1.LoginListener.EaglerClassProxy4188703599269573.e(Unknown Source) ~[?:?]
+	at net.minecraft.server.v1_12_R1.NetworkManager.a(NetworkManager.java:476) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.ServerConnection.c(ServerConnection.java:166) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.D(MinecraftServer.java:1053) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.DedicatedServer.D(DedicatedServer.java:419) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.C(MinecraftServer.java:858) ~[server.jar:git-Beast-"95dc571"]
+	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:742) ~[server.jar:git-Beast-"95dc571"]
+	at java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: java.lang.ExceptionInInitializerError: Exception java.lang.IllegalStateException: Class net.minecraft.server.v1_12_R1.PacketPlayOutPlayerInfo$EnumPlayerInfoAction is expected to have 1 field of type com.mojang.authlib.GameProfile, but has 0: [] [in thread "Server thread"]
+	at me.neznamy.tab.shared.util.ReflectionUtils.getOnlyField(ReflectionUtils.java:154) ~[?:?]
+	at me.neznamy.tab.platforms.bukkit.v1_12_R1.NMSTabListEntryTracker.<clinit>(NMSTabListEntryTracker.java:23) ~[?:?]
+	... 21 more
+[12:55:37] [Server thread/INFO]: noob_noob_noob09[/98.114.224.117:56410] logged in with entity id 108 at ([world]-284.69999998807907, 51.0, 3332.1256495677735)
+[12:55:37] [Server thread/INFO]: [BlissGems] noob_noob_noob09 joined | Gem:Speed | Tier:1 | Energy:0
+[12:55:37] [Server thread/INFO]: [BlissGems] noob_noob_noob09 joined | Gem:Speed | Tier:1 | Energy:0
+[12:55:38] [Server thread/INFO]: [EaglerHostCorePlus] The plugin has detected that you have the Pro Tier
+[12:55:39] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that PlayerPoints has an update available. Current Version: 3.3.3 -> New Version: 3.3.4
+[12:55:39] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that SetSpawn has an update available. Current Version: 1.5 -> New Version: 2.5
+[12:55:39] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that CrazyEnchantments has an update available. Current Version: 1.8.1.0 -> New Version: 1.8.1.1
+[12:55:39] [Craft Scheduler Thread - 10/WARN]: [EaglerHostCorePlus] The plugin update notifier found that ChunkSpawnerLimiter has an update available. Current Version: 3.0.9 -> New Version: 5.0.1
+[12:55:39] [Craft Scheduler Thread - 10/INFO]: [AuthMe] The user pro_king590 has 29 accounts:
+[12:55:39] [Craft Scheduler Thread - 10/INFO]: [AuthMe] pro_king590, pro_gamer, proprogamr, flame_frags_90, anas_pro_w1c, noob_noob_noob, flame_frags_90_, pro1, pro2, pro3, pro4, pro5, pro6, pro7, pro_gamer981, flame_frags_90w, proadmin, stveveenlolwemmb, noob_noob_noob_, anas_pro981, noob_noob_noob00, noob_noob_noob92, pro_king59, noob_noob_noob02, noob_noob_noob0w, noob_noob_noob09, kingofphillynewk, banbanbanbanaban, unbanpro_king590.
+[12:55:39] [Craft Scheduler Thread - 10/INFO]: [AuthMe] pro_king590 logged in 98.114.224.117
+[12:55:39] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Connecting to wss://https://server-remote-control--s20064761.replit.app/plugin-ws
+[12:55:39] [pool-9-thread-1/WARN]: [MCConsole] [MCConsole] Connection failed: https
+[12:55:39] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Reconnecting in 5s...
+[12:55:44] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Connecting to wss://https://server-remote-control--s20064761.replit.app/plugin-ws
+[12:55:44] [pool-9-thread-1/WARN]: [MCConsole] [MCConsole] Connection failed: https
+[12:55:44] [pool-9-thread-1/INFO]: [MCConsole] [MCConsole] Reconnecting in 5s...
