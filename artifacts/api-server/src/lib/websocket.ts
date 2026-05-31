@@ -2,27 +2,37 @@ import { WebSocketServer, WebSocket } from "ws";
 import { IncomingMessage } from "http";
 import { Server } from "http";
 import { logger } from "./logger";
+import { sessionParser } from "./session";
 
-// WebSocket clients: plugin and web browsers
+// Current state
 let pluginSocket: WebSocket | null = null;
 const webClients = new Set<WebSocket>();
+let currentPlayers: string[] = [];
 
 export function setupWebSockets(server: Server) {
-  // Plugin WS — Minecraft plugin connects here to stream console
   const pluginWss = new WebSocketServer({ noServer: true });
-  // Web clients WS — browser connects here for live console
   const consoleWss = new WebSocketServer({ noServer: true });
 
   server.on("upgrade", (req: IncomingMessage, socket, head) => {
     const url = req.url ?? "";
 
     if (url.startsWith("/plugin-ws")) {
+      // Plugin connection — no browser auth needed
       pluginWss.handleUpgrade(req, socket, head, (ws) => {
         pluginWss.emit("connection", ws, req);
       });
     } else if (url.startsWith("/console-ws")) {
-      consoleWss.handleUpgrade(req, socket, head, (ws) => {
-        consoleWss.emit("connection", ws, req);
+      // Browser connection — require session auth
+      sessionParser(req as any, {} as any, () => {
+        const session = (req as any).session;
+        if (!session?.authenticated) {
+          socket.write("HTTP/1.1 401 Unauthorized\r\n\r\n");
+          socket.destroy();
+          return;
+        }
+        consoleWss.handleUpgrade(req, socket, head, (ws) => {
+          consoleWss.emit("connection", ws, req);
+        });
       });
     } else {
       socket.destroy();
@@ -33,16 +43,19 @@ export function setupWebSockets(server: Server) {
     logger.info("Minecraft plugin connected");
     pluginSocket = ws;
 
-    // Notify all web clients that the plugin is connected
     broadcastToWeb({ type: "status", connected: true });
 
     ws.on("message", (raw) => {
       try {
         const msg = JSON.parse(raw.toString());
-        // Forward console log lines to all web clients
+
         if (msg.type === "log") {
           broadcastToWeb({ type: "log", line: msg.line });
+        } else if (msg.type === "players") {
+          currentPlayers = Array.isArray(msg.players) ? msg.players : [];
+          broadcastToWeb({ type: "players", players: currentPlayers });
         }
+        // ignore ping type
       } catch {
         // Forward raw line as a log
         broadcastToWeb({ type: "log", line: raw.toString() });
@@ -52,7 +65,9 @@ export function setupWebSockets(server: Server) {
     ws.on("close", () => {
       logger.info("Minecraft plugin disconnected");
       pluginSocket = null;
+      currentPlayers = [];
       broadcastToWeb({ type: "status", connected: false });
+      broadcastToWeb({ type: "players", players: [] });
     });
 
     ws.on("error", (err) => {
@@ -64,13 +79,16 @@ export function setupWebSockets(server: Server) {
     webClients.add(ws);
     logger.info({ count: webClients.size }, "Web client connected");
 
-    // Send current plugin connection status immediately
-    ws.send(JSON.stringify({ type: "status", connected: pluginSocket !== null && pluginSocket.readyState === WebSocket.OPEN }));
+    // Send current state immediately on connect
+    ws.send(JSON.stringify({
+      type: "status",
+      connected: pluginSocket !== null && pluginSocket.readyState === WebSocket.OPEN,
+    }));
+    ws.send(JSON.stringify({ type: "players", players: currentPlayers }));
 
     ws.on("message", (raw) => {
       try {
         const msg = JSON.parse(raw.toString());
-        // Forward commands from web to the plugin
         if (msg.type === "command" && typeof msg.command === "string") {
           sendCommandToPlugin(msg.command);
         }

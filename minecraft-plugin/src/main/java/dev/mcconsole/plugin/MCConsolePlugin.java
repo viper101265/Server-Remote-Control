@@ -1,17 +1,19 @@
 package dev.mcconsole.plugin;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.core.Logger;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import java.util.logging.Handler;
-import java.util.logging.LogRecord;
-import java.util.logging.Logger;
+import java.util.ArrayList;
+import java.util.List;
 
 public class MCConsolePlugin extends JavaPlugin {
 
     private ConsoleWebSocketClient wsClient;
-    private ConsoleLogHandler logHandler;
+    private ConsoleLog4jAppender log4jAppender;
+    private PlayerListener playerListener;
 
     @Override
     public void onEnable() {
@@ -23,39 +25,65 @@ public class MCConsolePlugin extends JavaPlugin {
 
         // Auto-fix common mistake: user pastes https:// or http:// URL instead of wss:// / ws://
         String backendUrl = rawUrl;
-        if (backendUrl.startsWith("https://")) {
+        if (backendUrl.startsWith("wss://https://") || backendUrl.startsWith("wss://http://")) {
+            backendUrl = backendUrl.replaceFirst("wss://https://", "wss://").replaceFirst("wss://http://", "ws://");
+            getLogger().warning("backend-url had a double protocol — auto-corrected. Update your config.yml.");
+        } else if (backendUrl.startsWith("https://")) {
             backendUrl = "wss://" + backendUrl.substring("https://".length());
-            getLogger().warning("backend-url started with https:// — auto-corrected to wss://. Update your config.yml to avoid this warning.");
+            getLogger().warning("backend-url started with https:// — auto-corrected to wss://. Update your config.yml.");
         } else if (backendUrl.startsWith("http://")) {
             backendUrl = "ws://" + backendUrl.substring("http://".length());
-            getLogger().warning("backend-url started with http:// — auto-corrected to ws://. Update your config.yml to avoid this warning.");
-        } else if (backendUrl.startsWith("wss://https://") || backendUrl.startsWith("wss://http://")) {
-            // Double-protocol: wss://https://... — strip the inner scheme
-            backendUrl = backendUrl.replaceFirst("wss://https://", "wss://").replaceFirst("wss://http://", "ws://");
-            getLogger().warning("backend-url had a double protocol (e.g. wss://https://...) — auto-corrected. Update your config.yml.");
+            getLogger().warning("backend-url started with http:// — auto-corrected to ws://. Update your config.yml.");
         }
 
         getLogger().info("MCConsole starting — connecting to: " + backendUrl);
 
         wsClient = new ConsoleWebSocketClient(this, backendUrl, reconnectDelay, debug);
+
+        // When connected, send the current player list
+        wsClient.setConnectCallback(() -> {
+            List<String> names = new ArrayList<>();
+            for (org.bukkit.entity.Player p : getServer().getOnlinePlayers()) {
+                names.add(p.getName());
+            }
+            wsClient.sendPlayers(names);
+        });
+
         wsClient.connectAsync();
 
-        // Attach a log handler to the root logger so we capture all console output
-        logHandler = new ConsoleLogHandler(wsClient);
-        Logger rootLogger = Logger.getLogger("");
-        rootLogger.addHandler(logHandler);
+        // Attach Log4j2 appender to capture ALL server console output
+        try {
+            Logger rootLogger = (Logger) LogManager.getRootLogger();
+            log4jAppender = new ConsoleLog4jAppender(wsClient);
+            log4jAppender.start();
+            rootLogger.addAppender(log4jAppender);
+            getLogger().info("MCConsole: Log4j2 console capture active.");
+        } catch (Exception e) {
+            getLogger().warning("MCConsole: Could not attach Log4j2 appender: " + e.getMessage());
+        }
+
+        // Register player join/quit listener
+        playerListener = new PlayerListener(this, wsClient);
+        getServer().getPluginManager().registerEvents(playerListener, this);
 
         getLogger().info("MCConsole enabled. Console streaming active.");
     }
 
     @Override
     public void onDisable() {
-        if (logHandler != null) {
-            Logger.getLogger("").removeHandler(logHandler);
+        // Detach Log4j2 appender
+        if (log4jAppender != null) {
+            try {
+                Logger rootLogger = (Logger) LogManager.getRootLogger();
+                rootLogger.removeAppender(log4jAppender);
+                log4jAppender.stop();
+            } catch (Exception ignored) {}
         }
+
         if (wsClient != null) {
             wsClient.shutdown();
         }
+
         getLogger().info("MCConsole disabled.");
     }
 
@@ -77,6 +105,13 @@ public class MCConsolePlugin extends JavaPlugin {
                         newUrl,
                         getConfig().getInt("reconnect-delay", 5),
                         getConfig().getBoolean("debug", false));
+                wsClient.setConnectCallback(() -> {
+                    List<String> names = new ArrayList<>();
+                    for (org.bukkit.entity.Player p : getServer().getOnlinePlayers()) {
+                        names.add(p.getName());
+                    }
+                    wsClient.sendPlayers(names);
+                });
                 wsClient.connectAsync();
                 sender.sendMessage("[MCConsole] Reloaded and reconnecting to: " + newUrl);
                 break;

@@ -1,16 +1,8 @@
 package dev.mcconsole.plugin;
 
-import org.bukkit.Bukkit;
-
-import javax.net.ssl.SSLContext;
-import javax.net.ssl.TrustManager;
-import javax.net.ssl.X509TrustManager;
-import java.io.IOException;
-import java.io.OutputStream;
 import java.net.URI;
 import java.net.URISyntaxException;
-import java.nio.charset.StandardCharsets;
-import java.security.cert.X509Certificate;
+import java.util.List;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.ScheduledFuture;
@@ -18,21 +10,22 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.logging.Logger;
 
-import javax.net.ssl.HttpsURLConnection;
-import java.net.URL;
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-
 /**
- * Lightweight WebSocket client using Java's built-in HTTP upgrade mechanism.
- * No external library needed — pure Java 8 compatible.
+ * Manages the persistent WebSocket connection to the web backend.
  *
- * Protocol:
- *   - Outgoing to backend: JSON { "type": "log", "line": "..." }
- *   - Incoming from backend: JSON { "type": "command", "command": "..." }
- *   - Heartbeat ping: JSON { "type": "ping" }
+ * Protocol (outgoing):
+ *   { "type": "log",     "line": "..." }
+ *   { "type": "players", "players": ["name", ...] }
+ *   { "type": "ping" }
+ *
+ * Protocol (incoming):
+ *   { "type": "command", "command": "say hello" }
  */
 public class ConsoleWebSocketClient {
+
+    public interface ConnectCallback {
+        void onPluginConnected();
+    }
 
     private final MCConsolePlugin plugin;
     private final String backendUrl;
@@ -45,6 +38,7 @@ public class ConsoleWebSocketClient {
     private final AtomicBoolean connected = new AtomicBoolean(false);
     private volatile MinimalWebSocket socket;
     private ScheduledFuture<?> reconnectFuture;
+    private ConnectCallback connectCallback;
 
     public ConsoleWebSocketClient(MCConsolePlugin plugin, String backendUrl,
                                   int reconnectDelaySecs, boolean debug) {
@@ -53,6 +47,10 @@ public class ConsoleWebSocketClient {
         this.reconnectDelaySecs = reconnectDelaySecs;
         this.debug = debug;
         this.logger = plugin.getLogger();
+    }
+
+    public void setConnectCallback(ConnectCallback callback) {
+        this.connectCallback = callback;
     }
 
     public void connectAsync() {
@@ -64,11 +62,9 @@ public class ConsoleWebSocketClient {
         if (!running.get()) return;
         try {
             if (debug) logger.info("[MCConsole] Connecting to " + backendUrl);
-
             URI uri = new URI(backendUrl);
             socket = new MinimalWebSocket(uri, this);
             socket.connect();
-
         } catch (URISyntaxException e) {
             logger.severe("[MCConsole] Invalid backend URL: " + backendUrl);
         } catch (Exception e) {
@@ -80,22 +76,29 @@ public class ConsoleWebSocketClient {
     void onOpen() {
         connected.set(true);
         logger.info("[MCConsole] Connected to backend dashboard.");
-        // Start heartbeat every 30s
+
+        // Notify plugin so it can send initial player list
+        if (connectCallback != null) {
+            try {
+                connectCallback.onPluginConnected();
+            } catch (Exception ignored) {}
+        }
+
+        // Heartbeat every 30s
         scheduler.scheduleAtFixedRate(this::sendPing, 30, 30, TimeUnit.SECONDS);
     }
 
     void onMessage(String message) {
         if (debug) logger.info("[MCConsole] Received: " + message);
         try {
-            // Simple JSON parsing without external library
             if (message.contains("\"type\":\"command\"") || message.contains("\"type\": \"command\"")) {
                 String cmd = extractJsonString(message, "command");
                 if (cmd != null && !cmd.isEmpty()) {
                     logger.info("[MCConsole] Executing command from dashboard: " + cmd);
                     final String finalCmd = cmd;
-                    // Run on main thread
-                    Bukkit.getScheduler().runTask(plugin, () ->
-                            Bukkit.dispatchCommand(Bukkit.getConsoleSender(), finalCmd));
+                    plugin.getServer().getScheduler().runTask(plugin,
+                            () -> plugin.getServer().dispatchCommand(
+                                    plugin.getServer().getConsoleSender(), finalCmd));
                 }
             }
         } catch (Exception e) {
@@ -118,11 +121,32 @@ public class ConsoleWebSocketClient {
     public void sendLog(String line) {
         if (!connected.get() || socket == null) return;
         try {
-            String escaped = line.replace("\\", "\\\\").replace("\"", "\\\"")
-                    .replace("\n", "\\n").replace("\r", "\\r").replace("\t", "\\t");
+            String escaped = line
+                    .replace("\\", "\\\\")
+                    .replace("\"", "\\\"")
+                    .replace("\n", "\\n")
+                    .replace("\r", "\\r")
+                    .replace("\t", "\\t");
             socket.send("{\"type\":\"log\",\"line\":\"" + escaped + "\"}");
         } catch (Exception e) {
             if (debug) logger.warning("[MCConsole] Failed to send log: " + e.getMessage());
+        }
+    }
+
+    public void sendPlayers(List<String> playerNames) {
+        if (!connected.get() || socket == null) return;
+        try {
+            StringBuilder sb = new StringBuilder("[");
+            for (int i = 0; i < playerNames.size(); i++) {
+                if (i > 0) sb.append(",");
+                sb.append("\"")
+                  .append(playerNames.get(i).replace("\\", "\\\\").replace("\"", "\\\""))
+                  .append("\"");
+            }
+            sb.append("]");
+            socket.send("{\"type\":\"players\",\"players\":" + sb + "}");
+        } catch (Exception e) {
+            if (debug) logger.warning("[MCConsole] Failed to send players: " + e.getMessage());
         }
     }
 
@@ -156,31 +180,29 @@ public class ConsoleWebSocketClient {
         }
     }
 
-    /** Simple JSON string field extractor — no library needed */
     private String extractJsonString(String json, String key) {
         String search = "\"" + key + "\"";
         int idx = json.indexOf(search);
         if (idx < 0) return null;
         int colon = json.indexOf(':', idx + search.length());
         if (colon < 0) return null;
-        // Skip whitespace and find opening quote
         int start = colon + 1;
         while (start < json.length() && json.charAt(start) != '"') start++;
         if (start >= json.length()) return null;
-        start++; // skip opening quote
+        start++;
         StringBuilder sb = new StringBuilder();
-        boolean escaped2 = false;
+        boolean escaped = false;
         for (int i = start; i < json.length(); i++) {
             char c = json.charAt(i);
-            if (escaped2) {
+            if (escaped) {
                 if (c == '"') sb.append('"');
                 else if (c == '\\') sb.append('\\');
                 else if (c == 'n') sb.append('\n');
                 else if (c == 't') sb.append('\t');
                 else sb.append(c);
-                escaped2 = false;
+                escaped = false;
             } else if (c == '\\') {
-                escaped2 = true;
+                escaped = true;
             } else if (c == '"') {
                 break;
             } else {
