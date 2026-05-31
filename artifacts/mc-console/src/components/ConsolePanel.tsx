@@ -109,10 +109,10 @@ export function ConsolePanel() {
           </Button>
           <div className="flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
             <Circle className={`w-2 h-2 fill-current ${isConnected ? "text-green-500" : "text-red-500"}`} />
-            WS
+            Backend
           </div>
           <div className="flex items-center gap-1.5 text-xs text-muted-foreground font-sans">
-            <Circle className={`w-2 h-2 fill-current ${pluginConnected ? "text-green-500" : "text-amber-500"}`} />
+            <Circle className={`w-2 h-2 fill-current ${pluginConnected ? "text-green-500" : "text-red-500"}`} />
             Plugin
           </div>
         </div>
