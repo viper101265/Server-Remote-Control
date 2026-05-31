@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "MC Console Dashboard"
+version = "1.0.0"
+id = "artifacts/mc-console"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24298
+
+[services.development]
+run = "pnpm --filter @workspace/mc-console run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mc-console", "run", "build" ]
+publicDir = "artifacts/mc-console/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24298"
+BASE_PATH = "/"

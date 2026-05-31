@@ -3,13 +3,15 @@ info:
   # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Minecraft console dashboard API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: scheduled-commands
+    description: Scheduled command operations
 paths:
   /healthz:
     get:
@@ -24,6 +26,113 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+  /scheduled-commands:
+    get:
+      operationId: listScheduledCommands
+      tags: [scheduled-commands]
+      summary: List all scheduled commands
+      responses:
+        "200":
+          description: List of scheduled commands
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ScheduledCommand"
+    post:
+      operationId: createScheduledCommand
+      tags: [scheduled-commands]
+      summary: Create a scheduled command
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ScheduledCommandInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ScheduledCommand"
+        "400":
+          description: Validation error
+  /scheduled-commands/upcoming:
+    get:
+      operationId: getUpcomingCommands
+      tags: [scheduled-commands]
+      summary: Get upcoming scheduled commands (next 24h)
+      responses:
+        "200":
+          description: Upcoming commands
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/ScheduledCommand"
+  /scheduled-commands/{id}:
+    get:
+      operationId: getScheduledCommand
+      tags: [scheduled-commands]
+      summary: Get a scheduled command by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Scheduled command
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ScheduledCommand"
+        "404":
+          description: Not found
+    patch:
+      operationId: updateScheduledCommand
+      tags: [scheduled-commands]
+      summary: Update a scheduled command
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ScheduledCommandUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ScheduledCommand"
+        "404":
+          description: Not found
+    delete:
+      operationId: deleteScheduledCommand
+      tags: [scheduled-commands]
+      summary: Delete a scheduled command
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+        "404":
+          description: Not found
 components:
   schemas:
     HealthStatus:
@@ -33,4 +142,74 @@ components:
           type: string
       required:
         - status
-
+    ScheduledCommand:
+      type: object
+      required:
+        - id
+        - command
+        - scheduledAt
+        - repeat
+        - enabled
+        - createdAt
+      properties:
+        id:
+          type: integer
+        command:
+          type: string
+          description: The Minecraft console command to run (without leading slash)
+        scheduledAt:
+          type: string
+          format: date-time
+          description: When to run the command (ISO 8601 in CST)
+        label:
+          type: ["string", "null"]
+          description: Optional human-readable label
+        repeat:
+          type: string
+          enum: [once, daily, weekly]
+          description: How often to repeat
+        enabled:
+          type: boolean
+        lastRanAt:
+          type: ["string", "null"]
+          format: date-time
+        createdAt:
+          type: string
+          format: date-time
+    ScheduledCommandInput:
+      type: object
+      required:
+        - command
+        - scheduledAt
+        - repeat
+      properties:
+        command:
+          type: string
+          minLength: 1
+        scheduledAt:
+          type: string
+          format: date-time
+        label:
+          type: string
+        repeat:
+          type: string
+          enum: [once, daily, weekly]
+        enabled:
+          type: boolean
+          default: true
+    ScheduledCommandUpdate:
+      type: object
+      properties:
+        command:
+          type: string
+          minLength: 1
+        scheduledAt:
+          type: string
+          format: date-time
+        label:
+          type: ["string", "null"]
+        repeat:
+          type: string
+          enum: [once, daily, weekly]
+        enabled:
+          type: boolean

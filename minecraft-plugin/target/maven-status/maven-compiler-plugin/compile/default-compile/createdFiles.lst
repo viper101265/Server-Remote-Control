@@ -1,0 +1,5 @@
+dev/mcconsole/plugin/MCConsolePlugin.class
+dev/mcconsole/plugin/ConsoleWebSocketClient.class
+dev/mcconsole/plugin/ConsoleLogHandler.class
+dev/mcconsole/plugin/MinimalWebSocket$1.class
+dev/mcconsole/plugin/MinimalWebSocket.class

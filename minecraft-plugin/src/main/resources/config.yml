@@ -1,0 +1,11 @@
+# MC Console Plugin Configuration
+# URL of your web backend WebSocket endpoint.
+# Replace with your published Replit app URL.
+# Example: wss://your-app.replit.app/plugin-ws
+backend-url: wss://your-app.replit.app/plugin-ws
+
+# How many seconds to wait before reconnecting after a disconnect
+reconnect-delay: 5
+
+# Enable debug logging
+debug: false
