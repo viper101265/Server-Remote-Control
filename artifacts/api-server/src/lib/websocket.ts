@@ -8,6 +8,7 @@ import { sessionParser } from "./session";
 let pluginSocket: WebSocket | null = null;
 const webClients = new Set<WebSocket>();
 let currentPlayers: string[] = [];
+const pendingCommands: string[] = [];
 
 export function setupWebSockets(server: Server) {
   const pluginWss = new WebSocketServer({ noServer: true });
@@ -44,6 +45,21 @@ export function setupWebSockets(server: Server) {
     pluginSocket = ws;
 
     broadcastToWeb({ type: "status", connected: true });
+
+    // Drain any commands that were queued while the plugin was offline
+    if (pendingCommands.length > 0) {
+      const queued = pendingCommands.splice(0);
+      logger.info({ count: queued.length }, "Flushing queued commands to plugin");
+      broadcastToWeb({
+        type: "log",
+        line: `[ ${queued.length} queued command${queued.length === 1 ? "" : "s"} will now run ]`,
+      });
+      for (const cmd of queued) {
+        ws.send(JSON.stringify({ type: "command", command: cmd }));
+        broadcastToWeb({ type: "log", line: `[queued] > ${cmd}` });
+        logger.info({ command: cmd }, "Queued command sent to plugin");
+      }
+    }
 
     ws.on("message", (raw) => {
       try {
@@ -85,6 +101,7 @@ export function setupWebSockets(server: Server) {
       connected: pluginSocket !== null && pluginSocket.readyState === WebSocket.OPEN,
     }));
     ws.send(JSON.stringify({ type: "players", players: currentPlayers }));
+    ws.send(JSON.stringify({ type: "queue", pending: pendingCommands.length }));
 
     ws.on("message", (raw) => {
       try {
@@ -123,6 +140,13 @@ export function sendCommandToPlugin(command: string) {
     logger.info({ command }, "Command sent to plugin");
     return true;
   }
-  logger.warn({ command }, "Plugin not connected, command not sent");
+  // Plugin offline — queue it for when the plugin reconnects
+  pendingCommands.push(command);
+  logger.warn({ command, queueLength: pendingCommands.length }, "Plugin offline, command queued");
+  broadcastToWeb({
+    type: "log",
+    line: `[ Plugin offline — queued: ${command} (${pendingCommands.length} pending) ]`,
+  });
+  broadcastToWeb({ type: "queue", pending: pendingCommands.length });
   return false;
 }
